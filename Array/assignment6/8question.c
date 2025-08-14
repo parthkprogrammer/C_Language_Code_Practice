@@ -1,0 +1,21 @@
+#include<stdio.h>
+void main(){
+        int size;
+        printf("Enter array size:");
+        scanf("%d",&size);
+
+        int arr[size];
+        int product=1;
+        printf("Enter a array elements:\n");
+        for(int i=0; i<size; i++){
+                scanf("%d",&arr[i]);
+        }
+        for(int i=0; i<size; i++){
+                if(i%2!=0){
+                        product=product*arr[i];
+                }else{
+                       
+                }
+        }
+        printf("product of odd indexed elements:%d\n",product);
+}

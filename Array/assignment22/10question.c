@@ -1,0 +1,26 @@
+#include<stdio.h>
+void main(){
+        int size;
+
+        printf("Enter the size of the array:\n");
+        scanf("%d",&size);
+
+        int arr[size];
+
+        printf("Enter the array elements of array:\n");
+        for(int i=0; i<size; i++){
+                scanf("%d",&arr[i]);
+        }
+	printf("Array elements are:\n");
+	if(size%2==1){
+		for(int i=0; i<size; i++){
+			printf("%d\n",arr[i]);
+		}
+	}else{
+		for(int i=0; i<size; i++){
+			if(i%2==0){
+				printf("%d\n",arr[i]);
+			}
+		}
+	}
+}
